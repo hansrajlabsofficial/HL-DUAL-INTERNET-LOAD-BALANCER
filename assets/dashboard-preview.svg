@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 740" width="1120" height="740">
+  <defs>
+    <style>
+      .t { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+      .mono { font-family: Consolas, monospace; }
+    </style>
+  </defs>
+  <!-- Background -->
+  <rect width="1120" height="740" rx="16" fill="#0b0f17"/>
+  <!-- Window bar -->
+  <rect width="1120" height="40" rx="16" fill="#101827"/>
+  <rect y="24" width="1120" height="16" fill="#101827"/>
+  <circle cx="24" cy="20" r="6" fill="#ef4444"/>
+  <circle cx="44" cy="20" r="6" fill="#f59e0b"/>
+  <circle cx="64" cy="20" r="6" fill="#22c55e"/>
+  <text x="560" y="25" text-anchor="middle" class="t" font-size="13" fill="#8ea0be">HL Dual-Internet Load Balancer — http://127.0.0.1:8899 (Sanitized Preview)</text>
+
+  <!-- Header -->
+  <text x="36" y="84" class="t" font-size="26" font-weight="700" fill="#e6edf7">HL Dual-Internet Load Balancer</text>
+  <text x="36" y="106" class="t" font-size="14" fill="#8ea0be">100% Local &amp; Free Multi-WAN Proxy for Windows</text>
+  <text x="1084" y="92" text-anchor="end" class="t" font-size="13" fill="#8ea0be">2 adapter(s) • Proxy: 142.80 Mbps ↓ / 28.40 Mbps ↑</text>
+
+  <!-- 4 KPI cards -->
+  <g transform="translate(36, 128)">
+    <rect width="250" height="84" rx="12" fill="#131b2b" stroke="#23314d"/>
+    <text x="18" y="28" class="t" font-size="11" font-weight="600" fill="#8ea0be">COMBINED DOWNLOAD</text>
+    <text x="18" y="62" class="t" font-size="26" font-weight="700" fill="#38bdf8">215.40 Mbps</text>
+  </g>
+  <g transform="translate(302, 128)">
+    <rect width="250" height="84" rx="12" fill="#131b2b" stroke="#23314d"/>
+    <text x="18" y="28" class="t" font-size="11" font-weight="600" fill="#8ea0be">COMBINED UPLOAD</text>
+    <text x="18" y="62" class="t" font-size="26" font-weight="700" fill="#38bdf8">48.20 Mbps</text>
+  </g>
+  <g transform="translate(568, 128)">
+    <rect width="250" height="84" rx="12" fill="#131b2b" stroke="#23314d"/>
+    <text x="18" y="28" class="t" font-size="11" font-weight="600" fill="#8ea0be">ACTIVE CONNECTIONS</text>
+    <text x="18" y="62" class="t" font-size="26" font-weight="700" fill="#38bdf8">14</text>
+  </g>
+  <g transform="translate(834, 128)">
+    <rect width="250" height="84" rx="12" fill="#131b2b" stroke="#23314d"/>
+    <text x="18" y="28" class="t" font-size="11" font-weight="600" fill="#8ea0be">TOTAL TRANSFERRED</text>
+    <text x="18" y="62" class="t" font-size="26" font-weight="700" fill="#38bdf8">4.82 GB</text>
+  </g>
+
+  <!-- Live Combined Speed Test Card -->
+  <g transform="translate(36, 230)">
+    <rect width="1048" height="162" rx="12" fill="#131b2b" stroke="#23314d"/>
+    <text x="20" y="28" class="t" font-size="12" font-weight="600" fill="#8ea0be">LIVE COMBINED SPEED TEST</text>
+    <text x="20" y="56" class="t" font-size="16" fill="#e6edf7">Combined: <tspan font-weight="700" fill="#38bdf8">215.40 Mbps</tspan></text>
+    <text x="1028" y="56" text-anchor="end" class="t" font-size="16" fill="#e6edf7">Peak: <tspan font-weight="700" fill="#22c55e">232.10 Mbps</tspan></text>
+    <!-- Progress bar -->
+    <rect x="20" y="70" width="1008" height="10" rx="5" fill="#1e293b"/>
+    <rect x="20" y="70" width="760" height="10" rx="5" fill="#0284c7"/>
+    <!-- Two sub-cards -->
+    <rect x="20" y="92" width="496" height="54" rx="8" fill="#0d1320" stroke="#23314d"/>
+    <text x="34" y="112" class="t" font-size="13" font-weight="600" fill="#e6edf7">Ethernet (Broadband)</text>
+    <text x="502" y="112" text-anchor="end" class="t" font-size="11" font-weight="700" fill="#86efac">DONE</text>
+    <rect x="34" y="121" width="468" height="7" rx="3.5" fill="#1e293b"/>
+    <rect x="34" y="121" width="120" height="7" rx="3.5" fill="#22c55e"/>
+    <text x="34" y="140" class="t" font-size="12" fill="#e6edf7" font-weight="600">42.10 Mbps</text>
+    <text x="502" y="140" text-anchor="end" class="t" font-size="11" fill="#8ea0be">23.84 MB</text>
+
+    <rect x="532" y="92" width="496" height="54" rx="8" fill="#0d1320" stroke="#23314d"/>
+    <text x="546" y="112" class="t" font-size="13" font-weight="600" fill="#e6edf7">Ethernet 2 (Mobile USB)</text>
+    <text x="1014" y="112" text-anchor="end" class="t" font-size="11" font-weight="700" fill="#86efac">DONE</text>
+    <rect x="546" y="121" width="468" height="7" rx="3.5" fill="#1e293b"/>
+    <rect x="546" y="121" width="380" height="7" rx="3.5" fill="#22c55e"/>
+    <text x="546" y="140" class="t" font-size="12" fill="#e6edf7" font-weight="600">173.30 Mbps</text>
+    <text x="1014" y="140" text-anchor="end" class="t" font-size="11" fill="#8ea0be">23.84 MB</text>
+  </g>
+
+  <!-- Strategy Bar -->
+  <g transform="translate(36, 408)">
+    <rect width="1048" height="48" rx="12" fill="#131b2b" stroke="#23314d"/>
+    <text x="20" y="29" class="t" font-size="14" fill="#e6edf7">Strategy:</text>
+    <rect x="92" y="10" width="180" height="28" rx="6" fill="#1a2438" stroke="#23314d"/>
+    <text x="104" y="29" class="t" font-size="13" fill="#e6edf7">Least Connections</text>
+    <rect x="286" y="10" width="142" height="28" rx="6" fill="#0284c7"/>
+    <text x="357" y="29" text-anchor="middle" class="t" font-size="13" font-weight="600" fill="#ffffff">Rescan Adapters</text>
+  </g>
+
+  <!-- Adapter Cards (RFC 5737 fake IPs only!) -->
+  <g transform="translate(36, 472)">
+    <rect width="516" height="132" rx="12" fill="#131b2b" stroke="#23314d"/>
+    <text x="18" y="28" class="t" font-size="15" font-weight="700" fill="#e6edf7">Ethernet (Broadband)</text>
+    <rect x="434" y="12" width="64" height="22" rx="11" fill="#14532d"/>
+    <text x="466" y="27" text-anchor="middle" class="t" font-size="11" font-weight="700" fill="#86efac">Enabled</text>
+    <text x="18" y="54" class="t" font-size="13" fill="#8ea0be">IP: <tspan fill="#e6edf7" font-weight="600">192.0.2.10</tspan>   Gateway: <tspan fill="#e6edf7" font-weight="600">192.0.2.1</tspan></text>
+    <text x="18" y="76" class="t" font-size="13" fill="#8ea0be">PC Live: <tspan fill="#38bdf8" font-weight="600">42.10 Mbps ↓</tspan>   <tspan fill="#e6edf7" font-weight="600">12.40 Mbps ↑</tspan></text>
+    <text x="18" y="98" class="t" font-size="13" fill="#8ea0be">Proxy Live: <tspan fill="#e6edf7" font-weight="600">3.9 MB/s ↓</tspan>   Active: <tspan fill="#e6edf7" font-weight="600">5</tspan>   Total: <tspan fill="#e6edf7" font-weight="600">124</tspan></text>
+    <text x="18" y="118" class="t" font-size="12" fill="#8ea0be">Weight: [ 1 ▾ ]   [ Disable ]</text>
+  </g>
+  <g transform="translate(568, 472)">
+    <rect width="516" height="132" rx="12" fill="#131b2b" stroke="#23314d"/>
+    <text x="18" y="28" class="t" font-size="15" font-weight="700" fill="#e6edf7">Ethernet 2 (Mobile USB)</text>
+    <rect x="434" y="12" width="64" height="22" rx="11" fill="#14532d"/>
+    <text x="466" y="27" text-anchor="middle" class="t" font-size="11" font-weight="700" fill="#86efac">Enabled</text>
+    <text x="18" y="54" class="t" font-size="13" fill="#8ea0be">IP: <tspan fill="#e6edf7" font-weight="600">198.51.100.20</tspan>   Gateway: <tspan fill="#e6edf7" font-weight="600">198.51.100.1</tspan></text>
+    <text x="18" y="76" class="t" font-size="13" fill="#8ea0be">PC Live: <tspan fill="#38bdf8" font-weight="600">173.30 Mbps ↓</tspan>   <tspan fill="#e6edf7" font-weight="600">35.80 Mbps ↑</tspan></text>
+    <text x="18" y="98" class="t" font-size="13" fill="#8ea0be">Proxy Live: <tspan fill="#e6edf7" font-weight="600">14.2 MB/s ↓</tspan>   Active: <tspan fill="#e6edf7" font-weight="600">9</tspan>   Total: <tspan fill="#e6edf7" font-weight="600">388</tspan></text>
+    <text x="18" y="118" class="t" font-size="12" fill="#8ea0be">Weight: [ 4 ▾ ]   [ Disable ]</text>
+  </g>
+
+  <!-- Active Apps & Network Map -->
+  <g transform="translate(36, 620)">
+    <rect width="1048" height="96" rx="12" fill="#131b2b" stroke="#23314d"/>
+    <text x="18" y="26" class="t" font-size="14" font-weight="700" fill="#e6edf7">Active Apps &amp; Network Map (Live — 0 extra data)</text>
+    <text x="1030" y="26" text-anchor="end" class="t" font-size="12" fill="#8ea0be">Shows which Ethernet / Proxy each app uses</text>
+    <rect x="18" y="38" width="1012" height="22" rx="5" fill="#0d1320" stroke="#23314d"/>
+    <text x="28" y="54" class="t" font-size="12" fill="#e6edf7" font-weight="600">chrome <tspan fill="#8ea0be" font-weight="400">(10)</tspan></text>
+    <text x="1018" y="54" text-anchor="end" class="mono" font-size="11" fill="#7dd3fc">Proxy (8888): 10</text>
+    <rect x="18" y="65" width="1012" height="22" rx="5" fill="#0d1320" stroke="#23314d"/>
+    <text x="28" y="81" class="t" font-size="12" fill="#e6edf7" font-weight="600">qbittorrent <tspan fill="#8ea0be" font-weight="400">(8)</tspan></text>
+    <text x="1018" y="81" text-anchor="end" class="mono" font-size="11" fill="#7dd3fc">SOCKS5 (1080): 8</text>
+  </g>
+</svg>

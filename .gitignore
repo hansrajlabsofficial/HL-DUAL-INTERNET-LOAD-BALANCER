@@ -1,0 +1,16 @@
+# Binaries & downloaded tools (users download these locally via scripts)
+tun2socks/tun2socks.exe
+tun2socks/wintun.dll
+tun2socks/wintun/
+tun2socks/_tmp_extract/
+*.zip
+*.exe
+*.dll
+
+# Local runtime files
+*.log
+*.env
+.env
+node_modules/
+.DS_Store
+Thumbs.db
