@@ -17,6 +17,16 @@
 
 ---
 
+## Benefits
+
+- **Faster Multi-Connection Downloads:** Combine bandwidth from multiple internet connections (e.g., Broadband Ethernet + Mobile USB Tethering) in browsers, IDM, and Torrent apps.
+- **Automatic Failover & Higher Uptime:** If one internet line drops or slows down, new connections automatically route over the healthy line without manual switching.
+- **100% Free & Local (No VPS / No Subscription):** Runs entirely on `127.0.0.1` using built-in Node.js modules — zero monthly fees, zero third-party proxy servers, zero data caps.
+- **Real-Time Visibility:** See both **PC Live Speed** (all traffic) and **Proxy Live Speed**, per-app adapter usage, and combined speed tests in one clean dashboard.
+- **Zero Extra Overhead:** Lightweight script with `NoDelay` TCP sockets and zero external npm packages; safe one-click **Enable / Disable / Stop** anytime.
+
+---
+
 ## Features
 
 - **HTTP / HTTPS CONNECT Proxy** (`127.0.0.1:8888`) — Chrome, Edge, IDM, curl, Git, etc.
