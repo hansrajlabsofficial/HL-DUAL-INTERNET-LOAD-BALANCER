@@ -53,6 +53,12 @@
 
 ## Quick Download & Setup
 
+### Option A — Direct ZIP Download (Easiest for Users!)
+1. Go to [**Releases**](https://github.com/hansrajlabsofficial/HL-DUAL-INTERNET-LOAD-BALANCER/releases) (or click **Code → Download ZIP**).
+2. Extract **`HL-Dual-Internet-Load-Balancer-v1.0.0.zip`** anywhere.
+3. Double-click **`Setup.bat`** — it checks/installs Node.js automatically, enables the proxy, and launches the standalone app window!
+
+### Option B — Git Clone
 ```powershell
 git clone https://github.com/hansrajlabsofficial/HL-DUAL-INTERNET-LOAD-BALANCER.git
 cd HL-DUAL-INTERNET-LOAD-BALANCER
